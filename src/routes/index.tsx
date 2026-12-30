@@ -556,72 +556,15 @@ function Apps() {
               );
             })}
           </div>
-        </article>
-      ))}
-      <dialog
-        ref={viewer}
-        aria-label="App screenshot"
-        onClick={() => viewer.current?.close()}
-      >
-        <button aria-label="Close preview">
-          <X />
-        </button>
-        {preview && <img src={preview.src} alt={preview.alt} />}
-      </dialog>
-    </section>
-  );
-}
+        </section>
 
-function Contact() {
-  return (
-    <section
-      className="sheet contact"
-      id="contact"
-      aria-labelledby="contact-title"
-    >
-      <div className="smile" aria-hidden="true">
-        <svg viewBox="0 0 100 100">
-          <path d="M33 33v14m34-14v14" strokeWidth="9" strokeLinecap="round" />
-          <path d="M18 57Q49 96 82 57" fill="none" strokeWidth="5" />
-        </svg>
-      </div>
-      <h2 id="contact-title">Let’s talk</h2>
-      <p className="hand">Got a project in mind? Tell me about it.</p>
-      <a
-        className="ink-button"
-        href={
-          "mailto:" + email + "?subject=Project%20inquiry%20for%20Alok%20Dey"
-        }
-      >
-        <ArrowUpRight aria-hidden="true" />
-        Email me
-      </a>
-      <div className="channels">
-        {channels.map(({ text, url, icon: Icon }) => (
-          <a key={url} href={url}>
-            <Icon aria-hidden="true" size={18} />
-            {text}
-          </a>
-        ))}
-        <a href="tel:+917086652716">
-          <Phone aria-hidden="true" size={18} />
-          +91 70866 52716
-        </a>
-      </div>
-    </section>
-  );
-}
-
-function Portfolio() {
-  return (
-    <>
-      <Header />
-      <main>
-        <Hero />
-        <About />
-        <Work />
-        <Apps />
-        <Contact />
+        <section className="contact-section" id="contact" aria-labelledby="contact-heading">
+          <div className="contact-inner section-wrap">
+            <SectionLabel number="05" label="HAVE A GOOD ONE IN MIND?" />
+            <div className="contact-copy reveal"><span className="contact-pretitle"><span className="status-dot" /> LET’S TALK ABOUT YOUR NEXT PROJECT</span><h2 id="contact-heading">Let’s make<br />something <span>matter.</span></h2><a className="contact-button" href="https://www.linkedin.com/in/alok-dey-912a11278/"><span>CONNECT ON LINKEDIN</span><span className="contact-button-icon"><ArrowUpRight aria-hidden="true" size={22} /></span></a><p className="contact-note">Thoughtful projects welcome. Good people too.</p></div>
+            <div className="contact-side-note reveal"><span>WEBSITE PROJECTS</span><span>MOBILE APPLICATIONS</span><span>AVAILABLE FOR COLLABORATION</span></div>
+          </div>
+        </section>
       </main>
       <footer>
         © 2026 Alok Dey
