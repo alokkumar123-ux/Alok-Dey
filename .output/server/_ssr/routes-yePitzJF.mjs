@@ -2,12 +2,12 @@ import { n as __toESM } from "../_runtime.mjs";
 import { n as require_react } from "../_libs/@radix-ui/react-compose-refs+[...].mjs";
 import { n as require_jsx_runtime } from "../_libs/react+tanstack__react-query.mjs";
 import { n as gsapWithCSS, t as ScrollTrigger } from "../_libs/gsap.mjs";
-import { a as ArrowRight, i as ArrowUpRight, n as Menu, o as ArrowDown, r as CodeXml, s as ArrowDownRight, t as X } from "../_libs/lucide-react.mjs";
+import { a as Instagram, c as ArrowRight, i as Mail, l as ArrowDown, n as Phone, o as CodeXml, r as Menu, s as ArrowUpRight, t as X, u as ArrowDownRight } from "../_libs/lucide-react.mjs";
 import { t as Lenis } from "../_libs/lenis.mjs";
 import { t as Slot } from "../_libs/radix-ui__react-slot.mjs";
 import { n as clsx, t as cva } from "../_libs/class-variance-authority+clsx.mjs";
 import { t as twMerge } from "../_libs/tailwind-merge.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/routes-N94XEfgR.js
+//#region node_modules/.nitro/vite/services/ssr/assets/routes-yePitzJF.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 function cn(...inputs) {
@@ -837,7 +837,7 @@ function Portfolio() {
 									}),
 									/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("a", {
 										className: "contact-button",
-										href: "mailto:?subject=Project%20inquiry%20for%20Alok%20Dey",
+										href: "mailto:alokkumardey.kxj@gmail.com?subject=Project%20inquiry%20for%20Alok%20Dey",
 										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "START A CONVERSATION" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 											className: "contact-button-icon",
 											children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ArrowUpRight, {
@@ -845,6 +845,98 @@ function Portfolio() {
 												size: 22
 											})
 										})]
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+										className: "contact-channels",
+										"aria-label": "Direct contact channels",
+										children: [
+											/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("a", {
+												className: "contact-channel",
+												href: "mailto:alokkumardey.kxj@gmail.com",
+												"aria-label": "Send email to alokkumardey.kxj@gmail.com",
+												children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+													className: "contact-channel-left",
+													children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+														className: "contact-channel-icon",
+														children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Mail, {
+															size: 16,
+															"aria-hidden": "true"
+														})
+													}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+														className: "contact-channel-text",
+														children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+															className: "contact-channel-label",
+															children: "Direct Email"
+														}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+															className: "contact-channel-val",
+															children: "alokkumardey.kxj@gmail.com"
+														})]
+													})]
+												}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ArrowUpRight, {
+													size: 15,
+													className: "contact-channel-arrow",
+													"aria-hidden": "true"
+												})]
+											}),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("a", {
+												className: "contact-channel",
+												href: "tel:+917086652716",
+												"aria-label": "Call or WhatsApp +917086652716",
+												children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+													className: "contact-channel-left",
+													children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+														className: "contact-channel-icon",
+														children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Phone, {
+															size: 16,
+															"aria-hidden": "true"
+														})
+													}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+														className: "contact-channel-text",
+														children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+															className: "contact-channel-label",
+															children: "Call / WhatsApp"
+														}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+															className: "contact-channel-val",
+															children: "+91 70866 52716"
+														})]
+													})]
+												}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ArrowUpRight, {
+													size: 15,
+													className: "contact-channel-arrow",
+													"aria-hidden": "true"
+												})]
+											}),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("a", {
+												className: "contact-channel",
+												href: "https://www.instagram.com/itsalok.exe/",
+												target: "_blank",
+												rel: "noreferrer",
+												"aria-label": "Instagram profile @itsalok.exe",
+												children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+													className: "contact-channel-left",
+													children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+														className: "contact-channel-icon",
+														children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Instagram, {
+															size: 16,
+															"aria-hidden": "true"
+														})
+													}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+														className: "contact-channel-text",
+														children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+															className: "contact-channel-label",
+															children: "Instagram"
+														}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+															className: "contact-channel-val",
+															children: "@itsalok.exe"
+														})]
+													})]
+												}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ArrowUpRight, {
+													size: 15,
+													className: "contact-channel-arrow",
+													"aria-hidden": "true"
+												})]
+											})
+										]
 									}),
 									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 										className: "contact-note",
